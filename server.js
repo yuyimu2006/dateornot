@@ -1,12 +1,19 @@
 ﻿const express = require('express');
+const fs = require('fs');
 const path = require('path');
 const sqlite3 = require('sqlite3').verbose();
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const dataDir = process.env.DATA_DIR || __dirname;
+const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
+fs.mkdirSync(dataDir, { recursive: true });
 const dbPath = path.join(dataDir, 'submissions.db');
-const db = new sqlite3.Database(dbPath);
+const db = new sqlite3.Database(dbPath, (err) => {
+  if (err) {
+    console.error(`Failed to open SQLite at ${dbPath}:`, err.message);
+    process.exit(1);
+  }
+});
 
 db.serialize(() => {
   db.run(`
@@ -161,4 +168,3 @@ app.get('/', (req, res) => {
 app.listen(PORT, () => {
   console.log(`dateornot server running on http://localhost:${PORT}`);
 });
-
