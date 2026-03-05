@@ -1,0 +1,84 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dateornot</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-layer forest" aria-hidden="true"></div>
+  <div class="bg-layer game" aria-hidden="true"></div>
+  <div class="ribbon-rain" id="ribbonRain" aria-hidden="true"></div>
+
+  <main class="card" id="card">
+    <section id="scene1">
+      <h1 id="title">Hi Xenia :) ,<br />请问你这周愿意和我出去吗？</h1>
+      <p id="subtitle">只能二选一，请认真考虑一下 :)</p>
+
+      <div class="actions" id="actions">
+        <button class="btn yes" id="yesBtn" type="button">Yes</button>
+        <button class="btn no" id="noBtn" type="button">No</button>
+      </div>
+    </section>
+
+    <section class="hidden" id="scene2">
+      <h2>Nice！请选择你更倾向的内容：</h2>
+      <div class="scene-options" id="sceneOptions">
+        <button class="btn scene-option" id="outdoorBtn" data-bg="forest" type="button">去外边走走？</button>
+        <button class="btn scene-option" id="gameBtn" data-bg="game" type="button">双人成行！</button>
+        <button class="btn scene-option" id="bothBtn" data-bg="both" type="button">...or both?</button>
+      </div>
+    </section>
+
+    <section class="hidden" id="scene3">
+      <h2>For real!?</h2>
+      <p>我一直在哭:(</p>
+      <div class="scene-options">
+        <button class="btn scene-option" id="tryAgainBtn" type="button">try again</button>
+      </div>
+    </section>
+
+    <section class="hidden" id="scene4">
+      <h2 id="outdoorTitle">你更喜欢哪个呢？</h2>
+      <div class="scene-options">
+        <button class="btn scene-option" id="forestBtn" type="button">森林</button>
+        <button class="btn scene-option" id="grassBtn" type="button">草原</button>
+      </div>
+    </section>
+
+    <section class="hidden" id="scene5">
+      <h2>Nice!</h2>
+      <p>一定要把上次的拍立得补上</p>
+      <div class="scene-options">
+        <button class="btn scene-option" id="gameContinueBtn" type="button">继续填写信息</button>
+      </div>
+    </section>
+
+    <section class="hidden" id="scene6">
+      <h2>感谢你接受我的邀请！</h2>
+      <p id="choiceSummary"></p>
+      <form id="inviteForm" class="invite-form" novalidate>
+        <label for="emailInput">邮箱：</label>
+        <input id="emailInput" name="email" type="email" required />
+
+        <label for="confirmEmailInput">确认邮箱：</label>
+        <input id="confirmEmailInput" name="confirmEmail" type="email" required />
+        <p id="emailError" class="error hidden">输错啦！</p>
+
+        <label for="noteInput">备注：（有什么想吃的吗嘻嘻）</label>
+        <textarea id="noteInput" name="note" rows="4"></textarea>
+
+        <button class="btn scene-option submit-btn" type="submit">提交</button>
+        <p id="submitStatus" class="tip hidden"></p>
+      </form>
+    </section>
+
+    <section class="hidden" id="scene7">
+      <h2>感谢！Yimu会在1-2个工作日内回复你，请记得查收消息🌹</h2>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
