@@ -1,83 +1,201 @@
-﻿<!doctype html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>dateornot</title>
+  <title>Logfresh | Global Postharvest Solutions</title>
+  <meta name="description" content="Multilingual postharvest website with product catalog, company profile, contact channels, AI assistant, cart and checkout entry." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
-<body>
-  <div class="bg-layer forest" aria-hidden="true"></div>
-  <div class="bg-layer game" aria-hidden="true"></div>
-  <div class="ribbon-rain" id="ribbonRain" aria-hidden="true"></div>
+<body data-page="home">
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="language-switch">
+        <button class="language-pill active" type="button" data-language="en">EN</button>
+        <button class="language-pill" type="button" data-language="zh">中文</button>
+        <button class="language-pill" type="button" data-language="es">ES</button>
+      </div>
+      <div class="utility-links">
+        <span data-i18n="utilityText">Global supply for importers, packers, distributors and cold stores.</span>
+      </div>
+    </div>
+  </div>
 
-  <main class="card" id="card">
-    <section id="scene1">
-      <h1 id="title">Hi Xenia :) ,<br />请问你这周愿意和我出去吗？</h1>
-      <p id="subtitle">只能二选一，请认真考虑一下 :)</p>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="./index.html" aria-label="Logfresh home">
+        <div class="brand-logo-slot">
+          <span>LOGO</span>
+          <small>Replace here</small>
+        </div>
+        <div class="brand-copy">
+          <strong>Logfresh</strong>
+          <span data-i18n="brandTagline">Postharvest technologies for global fresh produce markets.</span>
+        </div>
+      </a>
 
-      <div class="actions" id="actions">
-        <button class="btn yes" id="yesBtn" type="button">Yes</button>
-        <button class="btn no" id="noBtn" type="button">No</button>
+      <nav class="main-nav">
+        <a href="./index.html" data-nav="home" data-i18n="navHome">Home</a>
+        <a href="./products.html" data-nav="products" data-i18n="navProducts">Products</a>
+        <a href="./about.html" data-nav="about" data-i18n="navAbout">About</a>
+        <a href="./contact.html" data-nav="contact" data-i18n="navContact">Contact</a>
+        <a href="./checkout.html" data-nav="checkout" data-i18n="navCheckout">Checkout</a>
+      </nav>
+
+      <div class="header-tools">
+        <a class="cart-link" href="./checkout.html"><span data-i18n="cartLabel">Cart</span> <strong id="headerCartCount">0</strong></a>
+        <a class="header-cta" href="./contact.html" data-i18n="headerCta">Request Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-banner hero-home">
+      <div class="hero-image-slot">
+        <div class="hero-overlay"></div>
+        <div class="hero-image-note">
+          <span data-i18n="heroImageTitle">Homepage Banner Placeholder</span>
+          <small data-i18n="heroImageText">Replace with apples, pears, warehouse or treatment scene.</small>
+        </div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-label" data-i18n="homeHeroLabel">Global Postharvest Solutions</p>
+        <h1 data-i18n="homeHeroTitle">Keep fruit fresher, protect quality in storage, and support buyers worldwide.</h1>
+        <p class="hero-text" data-i18n="homeHeroText">
+          Logfresh is positioned as a multilingual postharvest website for 1-MCP solutions, hot fogging products,
+          disinfectants, residue-analysis support and global distributor communication.
+        </p>
+        <div class="hero-actions">
+          <a class="header-cta" href="./products.html" data-i18n="shopNow">Explore Products</a>
+          <a class="secondary-button" href="./about.html" data-i18n="learnCompany">Our Company</a>
+        </div>
       </div>
     </section>
 
-    <section class="hidden" id="scene2">
-      <h2>Nice！请选择你更倾向的内容：</h2>
-      <div class="scene-options" id="sceneOptions">
-        <button class="btn scene-option" id="outdoorBtn" data-bg="forest" type="button">去外边走走？</button>
-        <button class="btn scene-option" id="gameBtn" data-bg="game" type="button">双人成行！</button>
-        <button class="btn scene-option" id="bothBtn" data-bg="both" type="button">...or both?</button>
+    <section class="icon-strip container-panel">
+      <div class="container icon-strip-inner">
+        <article>
+          <div class="mini-icon">A</div>
+          <h3 data-i18n="homeBlock1Title">Apples & Pears</h3>
+          <p data-i18n="homeBlock1Text">Storage quality, scald control, disease management and 1-MCP programs.</p>
+        </article>
+        <article>
+          <div class="mini-icon">C</div>
+          <h3 data-i18n="homeBlock2Title">Cold Storage</h3>
+          <p data-i18n="homeBlock2Text">Disinfection, fogging workflows and technical operation support.</p>
+        </article>
+        <article>
+          <div class="mini-icon">G</div>
+          <h3 data-i18n="homeBlock3Title">Global Trade</h3>
+          <p data-i18n="homeBlock3Text">English, Chinese and Spanish entry for exporters, distributors and packers.</p>
+        </article>
       </div>
     </section>
 
-    <section class="hidden" id="scene3">
-      <h2>For real!?</h2>
-      <p>我一直在哭:(</p>
-      <div class="scene-options">
-        <button class="btn scene-option" id="tryAgainBtn" type="button">try again</button>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow" data-i18n="featuredEyebrow">Featured Lines</p>
+          <h2 data-i18n="featuredTitle">Core product lines already supported by your materials.</h2>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="feature-card">
+            <div class="product-thumb-slot">
+              <span>Product Image</span>
+              <small>2% 1-MCP Tablet</small>
+            </div>
+            <h3>2% 1-MCP Tablet</h3>
+            <p data-i18n="featured1Text">For containers, small rooms, medium cold stores and large overseas treatment spaces.</p>
+            <a class="text-link" href="./products.html" data-i18n="viewCatalog">View Catalog</a>
+          </article>
+          <article class="feature-card">
+            <div class="product-thumb-slot">
+              <span>Product Image</span>
+              <small>1-MCP Fresh Card</small>
+            </div>
+            <h3>1-MCP Fresh Card</h3>
+            <p data-i18n="featured2Text">Suitable for apples, dragon fruit, avocado, mango, kiwi, broccoli, tomato and more.</p>
+            <a class="text-link" href="./products.html" data-i18n="viewCatalog">View Catalog</a>
+          </article>
+          <article class="feature-card">
+            <div class="product-thumb-slot">
+              <span>Product Image</span>
+              <small>Hot Fogging</small>
+            </div>
+            <h3 data-i18n="featured3Title">Hot Fogging Concentrate</h3>
+            <p data-i18n="featured3Text">Fludioxonil, pyrimethanil, ethoxyquin and TBZ directions for apple and pear programs.</p>
+            <a class="text-link" href="./products.html" data-i18n="viewCatalog">View Catalog</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="hidden" id="scene4">
-      <h2 id="outdoorTitle">你更喜欢哪个呢？</h2>
-      <div class="scene-options">
-        <button class="btn scene-option" id="forestBtn" type="button">森林</button>
-        <button class="btn scene-option" id="grassBtn" type="button">草原</button>
+    <section class="section alt-section">
+      <div class="container split-layout">
+        <div class="content-panel">
+          <p class="eyebrow" data-i18n="whyEyebrow">Why This Site</p>
+          <h2 data-i18n="whyTitle">A homepage for presentation, and separate pages for real browsing and action.</h2>
+          <p data-i18n="whyText">
+            Instead of squeezing everything into one page, the site now leads users into a catalog page, company page,
+            contact page and checkout page. That makes it much easier to connect AI tools, payment systems and your backend later.
+          </p>
+          <ul class="simple-list">
+            <li data-i18n="whyItem1">Homepage for trust, positioning and key product exposure</li>
+            <li data-i18n="whyItem2">Dedicated product page for shopping and technical browsing</li>
+            <li data-i18n="whyItem3">Dedicated checkout and contact flows for conversion</li>
+          </ul>
+        </div>
+        <div class="visual-panel">
+          <div class="large-visual-slot">
+            <span>Company / Product Story Visual</span>
+            <small>Replace with warehouse, treatment or crop image</small>
+          </div>
+        </div>
       </div>
-    </section>
-
-    <section class="hidden" id="scene5">
-      <h2>Nice!</h2>
-      <p>一定要把上次的拍立得补上</p>
-      <div class="scene-options">
-        <button class="btn scene-option" id="gameContinueBtn" type="button">继续填写信息</button>
-      </div>
-    </section>
-
-    <section class="hidden" id="scene6">
-      <h2>感谢你接受我的邀请！</h2>
-      <p id="choiceSummary"></p>
-      <form id="inviteForm" class="invite-form" novalidate>
-        <label for="emailInput">邮箱：</label>
-        <input id="emailInput" name="email" type="email" required />
-
-        <label for="confirmEmailInput">确认邮箱：</label>
-        <input id="confirmEmailInput" name="confirmEmail" type="email" required />
-        <p id="emailError" class="error hidden">输错啦！</p>
-
-        <label for="noteInput">备注：（有什么想吃的吗嘻嘻）</label>
-        <textarea id="noteInput" name="note" rows="4"></textarea>
-
-        <button class="btn scene-option submit-btn" type="submit">提交</button>
-        <p id="submitStatus" class="tip hidden"></p>
-      </form>
-    </section>
-
-    <section class="hidden" id="scene7">
-      <h2>感谢！Yimu会在1-2个工作日内回复你，请记得查收消息🌹</h2>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logfresh</strong>
+        <p data-i18n="footerText">Postharvest technologies, multilingual communication, and global order readiness.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./products.html" data-i18n="navProducts">Products</a>
+        <a href="./about.html" data-i18n="navAbout">About</a>
+        <a href="./contact.html" data-i18n="navContact">Contact</a>
+        <a href="./checkout.html" data-i18n="navCheckout">Checkout</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="ai-widget" id="aiWidget">
+    <button class="ai-toggle" id="aiToggle" type="button">AI</button>
+    <div class="ai-panel hidden" id="aiPanel">
+      <div class="ai-panel-header">
+        <strong data-i18n="aiHeader">AI Sales Assistant</strong>
+        <button class="ai-close" id="aiClose" type="button">×</button>
+      </div>
+      <div class="ai-chat" id="aiChat">
+        <div class="chat-bubble ai" data-i18n="aiGreeting">Hello, I can help with product fit, order questions and payment guidance.</div>
+      </div>
+      <div class="ai-actions">
+        <button class="quick-question" type="button" data-question="Which 1-MCP product fits packaging spaces?">1-MCP</button>
+        <button class="quick-question" type="button" data-question="Do you support hot fogging for apples and pears?">Fogging</button>
+        <button class="quick-question" type="button" data-question="How will online payment connect later?">Payment</button>
+      </div>
+      <form class="ai-composer" id="aiComposer" novalidate>
+        <input id="aiInput" type="text" data-i18n-placeholder="aiInputPlaceholder" placeholder="Ask about products, payment or shipping..." />
+        <button class="ai-send" type="submit" data-i18n="aiSend">Send</button>
+      </form>
+    </div>
+  </aside>
 
   <script src="./script.js"></script>
 </body>
